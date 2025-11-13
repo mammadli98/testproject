@@ -1,0 +1,13 @@
+trigger:
+  - main
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+steps:
+  - checkout: self
+
+  - task: Bash@3
+    displayName: 'Shell Script ausführen'
+    inputs:
+      filePath: 'scripts/run.sh'
