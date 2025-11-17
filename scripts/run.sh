@@ -1,1 +1,1 @@
-echo "Hello from Shell Script"
+echo "Hello from GitHub Shell Script"
